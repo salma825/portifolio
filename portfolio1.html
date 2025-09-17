@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Salma Elshazli - Data Scientist & NLP Engineer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 100%);
+            color: #e0e0e0;
+        }
+        .hero-bg {
+            background: url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/071e0f21-e1fe-47f0-97f0-7861abf28078.png') no-repeat center center;
+            background-size: cover;
+            position: relative;
+        }
+        .hero-overlay {
+            background: rgba(0, 0, 0, 0.7);
+        }
+        .section-bg {
+            background: rgba(26, 26, 46, 0.85);
+        }
+        .skill-bar {
+            height: 8px;
+            background: #222;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .skill-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #00d4ff, #090979);
+            width: 0%;
+            transition: width 2s ease-in-out;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        nav a {
+            color: #e0e0e0;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #00d4ff;
+        }
+        /* Cards for skills and projects */
+        .card {
+            background-color: #22283b;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            box-shadow: 0 4px 8px rgb(0 0 0 / 0.5);
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+        }
+        .card:hover {
+            box-shadow: 0 8px 20px rgb(0 212 255 / 0.7);
+            transform: translateY(-5px);
+        }
+        /* Scrollbar for project tags */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+            margin-bottom: 0.5rem;
+        }
+        .tag {
+            background-color: #004466;
+            color: #00d4ff;
+            padding: 0.15rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            user-select: none;
+        }
+        /* Button style */
+        .btn-primary {
+            background: linear-gradient(90deg, #00d4ff, #090979);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(90deg, #0099cc, #06064f);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-black bg-opacity-90 z-20 p-4 backdrop-blur-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-white">Salma_Elshazli</h1>
+            <ul class="flex space-x-6">
+                <li><a href="#about" class="hover:text-blue-400">About</a></li>
+                <li><a href="#education" class="hover:text-blue-400">Education</a></li>
+                <li><a href="#skills" class="hover:text-blue-400">Skills</a></li>
+                <li><a href="#experience" class="hover:text-blue-400">Experience</a></li>
+                <li><a href="#services" class="hover:text-blue-400">Services</a></li>
+                <li><a href="#projects" class="hover:text-blue-400">Projects</a></li>
+                <li><a href="#contact" class="hover:text-blue-400">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Cover/Hero Section -->
+    <section id="cover" class="hero-bg min-h-screen flex items-center justify-center hero-overlay">
+        <div class="text-center px-4 fade-in max-w-3xl">
+            <img src="photo_2024-07-30_22-01-59.jpg" alt="Centered abstract visualization of neural networks and data streams with glowing nodes and connections representing artificial intelligence and machine learning concepts in a professional portfolio context" class="w-72 h-72 mx-auto mb-8 rounded-full border-4 border-white shadow-lg" />
+            <h1 class="text-5xl font-bold text-white mb-4">Salma Elshazli</h1>
+            <p class="text-2xl text-blue-400 mb-8">Data Scientist & NLP Engineer</p>
+            <p class="text-lg max-w-2xl mx-auto mb-10">Transforming data into actionable insights with cutting-edge NLP and machine learning solutions.</p>
+            <a href="#contact" class="btn-primary inline-block">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 section-bg">
+        <div class="container mx-auto px-4 fade-in max-w-4xl text-center">
+            <h2 class="text-4xl font-bold mb-10 text-white">About Me</h2>
+            <p class="text-lg leading-relaxed text-gray-300">
+                Hi, I’m Salma Elshazli, a passionate Data Scientist and NLP Engineer. I specialize in natural language processing, machine learning, and data-driven solutions that empower businesses to make smarter decisions. My journey began with a curiosity for language and data, leading me to develop innovative models that solve real-world problems. I thrive on challenges and love collaborating to create impactful AI-driven products.
+            </p>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 section-bg">
+        <div class="container mx-auto px-4 fade-in max-w-4xl">
+            <h2 class="text-4xl font-bold mb-10 text-white text-center">Education</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2">Bachelor in Artificial Intelligence</h3>
+                    <p class="text-gray-300">University of Kaher-Elsheik </p>
+                </div>
+                
+                <div class="card md:col-span-2">
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-4">Certifications</h3>
+                    <ul class="list-disc list-inside text-gray-300 space-y-2">
+                        <li>Machine Learning Specialization – Coursera</li>
+                        <li>Getting Started with Deep Learning – NVIDIA</li>
+                        <li>Introduction to Transformer-Based Natural LanguageProcessing – NVIDIA</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 section-bg">
+        <div class="container mx-auto px-4 fade-in max-w-6xl">
+            <h2 class="text-4xl font-bold mb-10 text-white text-center">Skills</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card text-center">
+                    <h3 class="text-xl font-semibold text-blue-400 mb-4">NLP Techniques</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>Text Preprocessing</li>
+                        <li>Sentiment Analysis</li>
+                        <li>Named Entity Recognition</li>
+                        <li>Language Modeling</li>
+                    </ul>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-xl font-semibold text-blue-400 mb-4">Programming</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>Python (expert)</li>
+                        <li>C++ (proficient)</li>
+                        <li>SQL (advanced)</li>
+                    </ul>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-xl font-semibold text-blue-400 mb-4">Tools & Platforms</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li>Jupyter</li>
+                        <li>TensorFlow & PyTorch</li>
+                        <li>AWS & Docker</li>
+                        <li>Git</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="py-20 section-bg">
+        <div class="container mx-auto px-4 fade-in max-w-4xl">
+            <h2 class="text-4xl font-bold mb-10 text-white text-center">Work Experience</h2>
+            <div class="space-y-8">
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2">Artificial Intelligence Intern</h3>
+                    <p class="text-gray-400 mb-2">National Telecomunication Institute, 2024 </p>
+                    <p class="text-gray-300">where I gained hands-on experience in machine learning and deep learning. During the program, I worked on a project to detect brain tumors using AI models. This enhanced my knowledge of deep learning techniques and their practical applications in healthcare.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2">Natural Language Processing Intern</h3>
+                    <p class="text-gray-400 mb-2">National Telecomunication Institute, 2025</p>
+                    <p class="text-gray-300">where I explored advanced concepts such as Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs). I gained hands-on experience in building NLP pipelines, fine-tuning models, and applying prompt engineering techniques. This deepened my understanding of modern NLP applications and their integration into real-world systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offered Services Section -->
+    <section id="services" class="py-20 section-bg">
+        <div class="container mx-auto px-4 fade-in max-w-6xl">
+            <h2 class="text-4xl font-bold mb-10 text-white text-center">Offered Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-semibold text-blue-400 mb-2">Custom NLP Model Development</h3>
+                    <p class="text-gray-300">Chatbots, sentiment analysis, text classification tailored to your needs.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-semibold text-blue-400 mb-2">Machine Learning Model Building</h3>
+                    <p class="text-gray-300">End-to-end ML solutions from preprocessing to deployment.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-semibold text-blue-400 mb-2">Data Analysis</h3>
+                    <p class="text-gray-300">including data cleaning, visualization, statistical insights, and predictive modeling to turn raw data into actionable decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 section-bg">
+        <div class="container mx-auto px-4 fade-in max-w-7xl">
+            <h2 class="text-4xl font-bold mb-10 text-white text-center">Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e0392a75-9dc5-4eae-b031-3406545d8188.png" alt="Interactive dashboard displaying sentiment analysis results with color-coded charts showing positive and negative sentiment distribution for e-commerce reviews" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2">Sentiment Analysis for Amazon E-commerce Reviews</h3>
+                    <p class="text-gray-300">Developed a sentiment analysis pipeline using BERT, achieving high accuracy in classifying customer reviews. Resulted in actionable insights that improved product recommendations.</p>
+                </div>
+                <div class="card">
+                    <img src="Screenshot 2025-09-10 093910.png" alt="Chatbot user interface on a mobile device screen with conversation bubbles showing automated responses for customer support inquiries" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2">Medical Chatbot </h3>
+                    <p class="text-gray-300">Designed and implemented an NLP-based chatbot that  diagnoses the disease, suggests the causes of infection, helps in finding medications, and is considered an easy way for doctors to retrieve information because it is based on a famous book called the gale encyclopedia of medicine.</p>
+                </div>
+                <div class="card">
+                    <img src="photo_2025-04-29_11-49-57.jpg" alt="Word cloud and graph visualization of topic modeling results showing clustered keywords and connections on social media data trends" class="w-full h-48 object-cover rounded mb-4" />
+                    <h3 class="text-2xl font-semibold text-blue-400 mb-2">Adidas Sales Analysis Dashboard </h3>
+                    <p class="text-gray-300">Aanalyzing Adidas sales data and built an interactive dashboard using Power BI, a powerful business intelligence and data visualization tool. The aim was to transform raw data into meaningful insights that support better decision-making.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/CTA Section -->
+    <section id="contact" class="py-20 section-bg">
+        <div class="container mx-auto px-4 fade-in text-center max-w-3xl">
+            <h2 class="text-4xl font-bold mb-10 text-white">Let's Collaborate</h2>
+            <p class="text-lg mb-8 text-gray-300">Let’s connect and explore how I can help you leverage data and NLP to drive your business forward!</p>
+            <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-8 mb-8 text-gray-300">
+                <div><strong class="text-blue-400">Email:</strong> <a href="mailto:salma.naser.elshazly@gmail.com" class="hover:text-white">salma.naser.elshazly@gmail.com</a></div>
+                <div><strong class="text-blue-400">LinkedIn:</strong> <a href="https://www.linkedin.com/in/salma-elshazli-2151ab249/" class="hover:text-white">www.linkedin.com/in/salma-elshazli</a></div>
+                <div><strong class="text-blue-400">GitHub:</strong> <a href="https://github.com/salma825" class="hover:text-white">github.com/salma825</a></div>
+            </div>
+            <button class="btn-primary">Get In Touch</button>
+        </div>
+    </section>
+
+    <!-- JavaScript for Animations -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            });
+            document.querySelectorAll('.fade-in').forEach(section => {
+                observer.observe(section);
+            });
+
+            // Animate skill bars
+            const skillSection = document.getElementById('skills');
+            const skillFill = document.querySelectorAll('.skill-fill');
+            const skillObserver = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting) {
+                    skillFill.forEach(fill => fill.style.width = fill.style.width || '90%');
+                }
+            });
+            skillObserver.observe(skillSection);
+
+            // Smooth scrolling for nav links
+            document.querySelectorAll('nav a').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
